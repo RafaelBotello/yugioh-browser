@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'ygoMatrixNew';
+  src: local('ygoMatrixNew'), url(./assets/fonts/ygoMatrixNew.ttf) format('truetype');
+  /* other formats include: 'woff2', 'truetype, 'opentype','embedded-opentype', and 'svg' */
+}
+
+@font-face {
+  font-family: 'ygoMatrixOld';
+  src: local('ygoMatrixOld'), url(./assets/fonts/ygoMatrixOld.ttf) format('truetype');
+  /* other formats include: 'woff2', 'truetype, 'opentype','embedded-opentype', and 'svg' */
+}
+
+@font-face {
+  font-family: 'ygoMatrixEffect';
+  src: local('ygoMatrixEffect'), url(./assets/fonts/ygoMatrixEffect.ttf) format('truetype');
+  /* other formats include: 'woff2', 'truetype, 'opentype','embedded-opentype', and 'svg' */
+}
+
+@font-face {
+  font-family: 'ygoNormalMonster';
+  src: local('ygoNormalMonster'), url(./assets/fonts/ygoNormalMonster.ttf) format('truetype');
+  /* other formats include: 'woff2', 'truetype, 'opentype','embedded-opentype', and 'svg' */
+}
+
+@font-face {
+  font-family: 'ygoAttributes';
+  src: local('ygoAttributes'), url(./assets/fonts/ygoAttributes.ttf) format('truetype');
+  /* other formats include: 'woff2', 'truetype, 'opentype','embedded-opentype', and 'svg' */
+}
+
+.ygoMatrixNew {
+  font-family: 'ygoMatrixNew', sans-serif;
+}
+
+.ygoMatrixOld {
+  font-family: 'ygoMatrixOld', sans-serif;
+}
+
+.ygoMatrixEffect {
+  font-family: 'ygoMatrixEffect', sans-serif;
+}
+
+.ygoNormalMonster {
+  font-family: 'ygoNormalMonster', sans-serif;
+}
+
+.ygoAttributes {
+  font-family: 'ygoAttributes', sans-serif;
+}
+
+@theme {
+  --color-darkbg: #171515;
+  --color-searchBoxBG: #eeeeee;
+}
+
+
+/* 	171515 */
